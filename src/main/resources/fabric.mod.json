@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "payparty",
+  "version": "${version}",
+  "name": "PayParty",
+  "description": "§6§lPayParty§r\n§7Wild on-screen shows every time someone pays you.\n§fMade for §bFallenChrzz_ §7(Chris / Fallen)\n§9Discord: §f@.ladyforest",
+  "authors": ["FallenChrzz_"],
+  "icon": "assets/payparty/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.fallen.payparty.PayParty"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
