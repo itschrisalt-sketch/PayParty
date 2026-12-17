@@ -31,9 +31,11 @@ public class Config {
     public double megaAmount = 500_000_000;
     /** Java regex. Each needs the groups (?<amount>...) and (?<name>...). */
     public List<String> patterns = new ArrayList<>(List.of(
+            // CMI
+            "^" + TAG + "You got " + AMT + " from (?<name>.+?)(?:\\.?\\s*Balance:.*?)?[.!]?$",
             // EssentialsX
             "^" + TAG + AMT + " has been received from (?<name>.+?)\\.?$",
-            // CMI and similar
+            // Others
             "^" + TAG + "You(?: have|'ve)? (?:just )?received " + AMT + " from (?<name>.+?)[.!]?$",
             "^" + TAG + "(?<name>[~.*]?\\w{1,16}) (?:has )?(?:paid|sent) you " + AMT + "[.!]?$"
     ));
